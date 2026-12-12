@@ -1,0 +1,6 @@
+Test Accounts (Live Production Instance):
+
+- Store Manager:        MGR-LUC-001   / xgDAissiaGwSGKLGy4Plog
+- Kitchen Staff:        STF-LUC-001   / M8PBtDj31NB4hyZsSd3l9Q
+- Bar Staff:            STF-LUC-002   / MYEU3eul5ZFUlCkCHS5uCw
+- Inventory Clerk:      STF-LUC-003   / RR5uIIUf4gCW0AfLdXdDtQ
